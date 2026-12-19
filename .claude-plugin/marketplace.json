@@ -1,0 +1,12 @@
+{
+  "name": "unopusmax",
+  "description": "UnOpusMAX: cheap-model routing for Claude Code.",
+  "owner": { "name": "itzalexzprime" },
+  "plugins": [
+    {
+      "name": "unopusmax",
+      "source": "./",
+      "description": "Send easy work to Haiku and Sonnet so Opus is saved for planning and hard bugs. Tracks estimated savings."
+    }
+  ]
+}

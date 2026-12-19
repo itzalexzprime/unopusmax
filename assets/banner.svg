@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">UnOpusMAX</title>
+  <desc id="d">Bar chart: Haiku does the most work, Sonnet some, Opus the least.</desc>
+  <rect width="1200" height="300" fill="#101214"/>
+  <text x="60" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="84" font-weight="800" fill="#f2efe8" letter-spacing="-2">UnOpus<tspan fill="#ffb454">MAX</tspan></text>
+  <text x="62" y="190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#9aa3ab">Easy work to cheap models. Opus only when it counts.</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#9aa3ab">
+    <text x="720" y="95" text-anchor="end">Haiku</text>
+    <rect x="740" y="76" width="400" height="26" rx="4" fill="#5fd3a5"/>
+    <text x="720" y="145" text-anchor="end">Sonnet</text>
+    <rect x="740" y="126" width="250" height="26" rx="4" fill="#5aa9ff"/>
+    <text x="720" y="195" text-anchor="end">Opus</text>
+    <rect x="740" y="176" width="70" height="26" rx="4" fill="#ffb454"/>
+  </g>
+  <text x="740" y="250" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#6b747c">Share of subagent work, illustrative</text>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "name": "unopusmax",
+  "version": "0.1.0",
+  "description": "UnOpusMAX: send easy work to Haiku and Sonnet so Opus is saved for planning and hard bugs. Tracks estimated savings.",
+  "author": { "name": "itzalexzprime" },
+  "homepage": "https://github.com/itzalexzprime/unopusmax",
+  "repository": "https://github.com/itzalexzprime/unopusmax",
+  "license": "MIT",
+  "keywords": ["subagents", "model-routing", "cost", "tokens", "opus", "haiku"]
+}
